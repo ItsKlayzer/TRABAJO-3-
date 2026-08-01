@@ -1,0 +1,96 @@
+/*esto es un comentrio*/
+/* el * permitira eliminar rellenos por defecto del navegador*/
+*{
+   margin: 0;/*quita el margen*/
+   padding: 0; /*quita el relleno interior que som todos los elemntos*/
+   box-sizing: border-box;/*hace que tanto como el ancho y el alto incluyan orden y pai*/
+
+}
+
+body{
+    font-family: Georgia;/*seleciona la fuente*/
+    background-color: #f1f8f3; /* Un verde pastel casi blanco, muy limpio */
+}
+
+header{
+    background-color: #c8e6c9; /* Verde intermedio suave */
+    color: #1b5e20;/* Verde bosque muy oscuro para que el título sí se lea */
+    text-align: center;/*alineacion de letra*/
+    padding: 40px;/*agrega un espacio internamente del superior*/
+
+}
+nav{
+    background: #1b5e20; /* Fondo verde oscuro para la barra del menú */
+
+}
+nav ul{
+    display: flex; /*distribuye el menu en fila*/
+    justify-content: center;/*ubica el menu al centro*/
+    list-style: none;/*quita los puntos en la lista*/
+
+}
+
+nav li{
+
+    margin: 16px;
+
+}
+
+nav a {
+    color: #e8f5e9; /* Letras verde clarito/blanquecino para que contrasten con el fondo oscuro */
+    text-decoration:none;
+    font-weight: bold;
+}
+
+.slider{
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.slider img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 1.5s;
+}
+
+main{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+section{
+    flex: 3;
+    background: #c8e6c9;
+    padding: 20px;
+}
+
+aside{
+    flex: 1;
+    background: #c8e6c9;
+    padding: 20px;
+}
+
+footer{
+    background: #1b5e20;
+    color: #c8e6c9;
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width:768px){
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+    main {
+        flex-direction: column;
+    }
+    .slider{
+        height: 220px;
+    }
+}
